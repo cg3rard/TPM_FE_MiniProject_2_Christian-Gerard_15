@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Add Product</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e9f4ff;
+  }
+  .sidebar {
+    width: 200px;
+    background: #5eb2ff;
+    height: 100vh;
+    padding-top: 20px;
+    color: white;
+    position: fixed;
+  }
+  .sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 6px;
+  }
+  .sidebar a.active {
+    background: #d9edff;
+    color: black;
+  }
+  .topbar {
+    margin-left: 200px;
+    height: 70px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .content {
+    margin-left: 200px;
+    padding: 30px;
+  }
+  .wrapper {
+    background: white;
+    width: 70%;
+    margin: auto;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  label {
+    display: inline-block;
+    width: 150px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  input, textarea {
+    width: 70%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #c8d9ea;
+    background: #e6f3ff;
+  }
+  textarea {
+    height: 80px;
+  }
+  .btn {
+    background: #1e90ff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    float: right;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2 style="margin-left:20px;">Fumart</h2>
+  <a href="#">Dashboard</a>
+  <a class="active" href="#">Products</a>
+  <a href="#">Orders</a>
+  <a href="#">Settings</a>
+  <hr>
+  <a href="#">Help</a>
+  <a href="#">Feedback</a>
+</div>
+
+<div class="topbar">
+  <h1>Add Product</h1>
+  <div class="profile"></div>
+</div>
+
+<div class="content">
+  <h2>Add Product</h2>
+
+  <div class="wrapper">
+    <form>
+      <label>Product Name:</label>
+      <input type="text"><br>
+
+      <label>Product Category:</label>
+      <input type="text"><br>
+
+      <label>Price:</label>
+      <input type="number"><br>
+
+      <label>Desc:</label>
+      <textarea></textarea><br>
+
+      <label>Photo:</label>
+      <input type="file"><br>
+
+      <button class="btn">Add Product</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
